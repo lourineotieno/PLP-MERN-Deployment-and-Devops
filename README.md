@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Deployment and DevOps for MERN Applications
 
 This assignment focuses on deploying a full MERN stack application to production, implementing CI/CD pipelines, and setting up monitoring for your application.
@@ -75,3 +76,6 @@ Your work will be automatically submitted when you push to your GitHub Classroom
 - [Railway Documentation](https://docs.railway.app/)
 - [Vercel Documentation](https://vercel.com/docs)
 - [Netlify Documentation](https://docs.netlify.com/) 
+=======
+# PLP-MERN-Deployment-and-Devops
+>>>>>>> cd002f5427c40270920029cc368255e4aed15394
